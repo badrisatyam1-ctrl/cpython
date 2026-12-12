@@ -1098,7 +1098,8 @@ always available. Unless explicitly noted otherwise, all variables are read-only
       single: profile function
       single: profiler
 
-   Get the profiler function as set by :func:`setprofile`.
+   Get the profiler function as set by :func:`setprofile`, or ``None`` if no
+   profiler function is currently set.
 
 
 .. function:: gettrace()
